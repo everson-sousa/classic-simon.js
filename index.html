@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Simon com Node.js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Jogo Simon</h1>
+
+    <div id="score-container">
+        <h2 id="score">Pontuação: 0</h2>
+    </div>
+
+    <div id="game-container">
+        <div id="game-board">
+            <button id="center-circle">
+                <div id="control-text">Iniciar</div>
+            </button>
+
+            <div class="color-btn" id="green"></div>
+            <div class="color-btn" id="red"></div>
+            <div class="color-btn" id="yellow"></div>
+            <div class="color-btn" id="blue"></div>
+        </div>
+    </div>
+
+    <div id="player-turn"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
